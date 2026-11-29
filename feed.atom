@@ -2,10 +2,30 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://news.theroseburgreceiver.com/index.html</id>
     <title>The Roseburg Receiver News</title>
-    <updated>2026-11-28T19:54:38.289Z</updated>
+    <updated>2026-11-29T03:38:19.598Z</updated>
     <generator>osmosfeed 1.15.1</generator>
     <link rel="alternate" href="https://news.theroseburgreceiver.com/index.html"/>
     <link rel="self" href="https://news.theroseburgreceiver.com/feed.atom"/>
+    <entry>
+        <title type="html"><![CDATA[WATERMAIN BREAK LEADS TO DAMAGE ALONG WEST HARVARD AVENUE IN ROSEBURG]]></title>
+        <id>https://kqennewsradio.com/?p=155377</id>
+        <link href="https://kqennewsradio.com/2026/11/28/watermain-break-leads-to-damage-along-west-harvard-avenue-in-roseburg/?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=watermain-break-leads-to-damage-along-west-harvard-avenue-in-roseburg"/>
+        <updated>2026-11-29T00:45:56.000Z</updated>
+        <summary type="html"><![CDATA[November 27, 2026 4:40 p.m.  A Friday night watermain break has led to damage along West Harvard Avenue in Roseburg. City of Roseburg Public Works Director Ryan Herinckx told News Radio 93-9 FM and 1240 KQEN that a 12-inch watermain broke about 10:00 p.m. along West Harvard, about 90 feet west of West Umpqua Street....]]></summary>
+        <author>
+            <name>Kyle Bailey</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Water Main Break Reduces West Harvard Avenue to One Lane Each Way]]></title>
+        <id>6b0b12a477fc0800012d1a9b</id>
+        <link href="https://www.theroseburgreceiver.com/water-main-break-reduces-west-harvard-avenue-to-one-lane-each-way/"/>
+        <updated>2026-11-28T21:40:43.000Z</updated>
+        <summary type="html"><![CDATA[West Harvard Avenue reopened to one lane in each direction between Umpqua and Harrison streets Saturday morning after a water main break. The City of Roseburg is working with a contractor to schedule repairs for next week.]]></summary>
+        <author>
+            <name>Joseph Ziegler</name>
+        </author>
+    </entry>
     <entry>
         <title type="html"><![CDATA[ROSEBURG MAN JAILED FOR STALKING ORDER VIOLATION, WARRANT]]></title>
         <id>https://kqennewsradio.com/?p=155374</id>
@@ -392,16 +412,6 @@
         <link href="https://www.theroseburgreceiver.com/roseburg-goodwill-opens-dec-10-with-high-school-band-and-ribbon-cutting/"/>
         <updated>2026-11-25T16:30:58.000Z</updated>
         <summary type="html"><![CDATA[Roseburg’s new Goodwill opens Dec. 10 in the former Rite Aid. Southern Oregon Goodwill told The Roseburg Receiver that the Roseburg High School band will play at 8:15 a.m., followed by a ribbon-cutting at 8:45 a.m. Doors open at 9 a.m.]]></summary>
-        <author>
-            <name>Joseph Ziegler</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[November 25, 2026]]></title>
-        <id>6b06744e77fc0800012d116b</id>
-        <link href="https://www.theroseburgreceiver.com/morning-scoop/november-25-2026/"/>
-        <updated>2026-11-25T14:29:31.000Z</updated>
-        <summary type="html"><![CDATA[The Roseburg Receiver Morning Scoop]]></summary>
         <author>
             <name>Joseph Ziegler</name>
         </author>
