@@ -2,10 +2,30 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://news.theroseburgreceiver.com/index.html</id>
     <title>The Roseburg Receiver News</title>
-    <updated>2026-12-04T20:40:36.177Z</updated>
+    <updated>2026-12-05T04:12:11.340Z</updated>
     <generator>osmosfeed 1.15.1</generator>
     <link rel="alternate" href="https://news.theroseburgreceiver.com/index.html"/>
     <link rel="self" href="https://news.theroseburgreceiver.com/feed.atom"/>
+    <entry>
+        <title type="html"><![CDATA[Douglas County Sheriff Says Deputies Won’t Seek Out Gun Owners Over Magazine Limit]]></title>
+        <id>6b1361fa3b5c980001699e69</id>
+        <link href="https://www.theroseburgreceiver.com/douglas-county-sheriff-says-deputies-wont-seek-out-gun-owners-over-magazine-limit/"/>
+        <updated>2026-12-05T01:05:58.000Z</updated>
+        <summary type="html"><![CDATA[Douglas County Sheriff John Hanlin says his office won’t actively seek out otherwise law-abiding people for possessing magazines that hold more than 10 rounds. Oregon’s Supreme Court upheld a narrowed version of the restriction, scheduled to apply in January 2028.]]></summary>
+        <author>
+            <name>Joseph Ziegler</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Oregon Campaign Contribution Limits Take Effect Jan. 1]]></title>
+        <id>6b1325963b5c980001699e42</id>
+        <link href="https://www.theroseburgreceiver.com/oregon-campaign-contribution-limits-take-effect-jan-1/"/>
+        <updated>2026-12-04T20:48:12.000Z</updated>
+        <summary type="html"><![CDATA[Oregon’s new campaign contribution limits take effect Jan. 1, 2027. Individuals and corporations will be capped at $3,300 per candidate per election under statewide rules that also apply to local races, including city council and county commissioner.]]></summary>
+        <author>
+            <name>Joseph Ziegler</name>
+        </author>
+    </entry>
     <entry>
         <title type="html"><![CDATA[Douglas County Roadwork Dec. 6-12: Possible I-5 Ramp Closures in Oakland, Delays on Oregon 138E]]></title>
         <id>6b131fbe3b5c980001699e24</id>
@@ -744,36 +764,6 @@
         <summary type="html"><![CDATA[Roseburg Police reported six incidents from November 30 through December 1, 2026, including two warrant arrests, two citations for prohibited camping and offensive littering, an outdoor burning citation, and a detoxification incident.]]></summary>
         <author>
             <name>The Roseburg Receiver</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Roseburg’s Residential Leaf Collection Continues Through January 4]]></title>
-        <id>6b0ee23477fc0800012d25ac</id>
-        <link href="https://www.theroseburgreceiver.com/roseburgs-residential-leaf-collection-continues-through-january-4/"/>
-        <updated>2026-12-01T15:07:47.000Z</updated>
-        <summary type="html"><![CDATA[Roseburg’s residential leaf collection program continues through January 4, 2027. Residents are encouraged to check collection route updates, properly prepare leaf piles and take advantage of free leaf deliveries when available.]]></summary>
-        <author>
-            <name>Joseph Ziegler</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Roseburg Public Library Kicks Off Winter Reading Program for All Ages]]></title>
-        <id>6b0ee1bf77fc0800012d2594</id>
-        <link href="https://www.theroseburgreceiver.com/roseburg-public-library-kicks-off-winter-reading-program-for-all-ages/"/>
-        <updated>2026-12-01T15:04:26.000Z</updated>
-        <summary type="html"><![CDATA[Roseburg Public Library’s Winter Reading Program begins December 1, inviting readers of all ages to log seven hours of reading for a chance to win prizes. Completed reading logs are due by 6 p.m. December 31.]]></summary>
-        <author>
-            <name>Joseph Ziegler</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[December 1, 2026]]></title>
-        <id>6b0ed88a77fc0800012d213e</id>
-        <link href="https://www.theroseburgreceiver.com/morning-scoop/december-1-2026/"/>
-        <updated>2026-12-01T14:49:43.000Z</updated>
-        <summary type="html"><![CDATA[The Roseburg Receiver Morning Scoop]]></summary>
-        <author>
-            <name>Joseph Ziegler</name>
         </author>
     </entry>
 </feed>
