@@ -6,6 +6,16 @@
       "siteUrl": "https://kqennewsradio.com",
       "articles": [
         {
+          "id": "https://kqennewsradio.com/?p=155676",
+          "author": "Kyle Bailey",
+          "description": "December 5, 2026 2:20 p.m.  On Friday, Douglas County Sheriff John Hanlin released a statement regarding the Oregon Supreme Court’s decision regarding Measure 114. The state court upheld most provisions of the legislation, which was passed by voters in 2022. Hanlin’s statement led with a response to the criminal offense of possessing a magazine with...",
+          "link": "https://kqennewsradio.com/2026/12/05/sheriff-hanlin-releases-statement-in-response-to-measure-114-ruling/?utm_source=rss&utm_medium=rss&utm_campaign=sheriff-hanlin-releases-statement-in-response-to-measure-114-ruling",
+          "publishedOn": "2026-12-05T22:24:49.000Z",
+          "wordCount": 2699,
+          "title": "SHERIFF HANLIN RELEASES STATEMENT IN RESPONSE TO MEASURE 114 RULING",
+          "imageUrl": "https://media.kqennewsradio.com/wp-content/uploads/20261205212412/NewHanlin.jph_-e1796509467218.jpg"
+        },
+        {
           "id": "https://kqennewsradio.com/?p=155674",
           "author": "Kyle Bailey",
           "description": "December 5, 2026 9:50 a.m.  A contractor for the Oregon Department of Transportation will continue maintenance work on Interstate 5 southbound off-ramp at exit 140 in the Oakland area through the middle of December. Dan Latham of ODOT said the off-ramp may be closed at night from 6:00 p.m. to 7:00 a.m. Latham said the...",
@@ -359,6 +369,21 @@
       "siteUrl": "https://www.nrtoday.com/search/?f=rss&t=article&c=news/local&l=50&s=start_time&sd=desc",
       "articles": [
         {
+          "id": "http://www.nrtoday.com/tncms/asset/editorial/b36fcb7d-7b58-4d62-a438-d3f96f2ba7af",
+          "author": "ANDREW GRIFFIN NR Today",
+          "description": "Little Brothers Pub will celebrate 50 years in operation this Saturday with a special celebration. One of downtown Roseburg's longest standing businesses, the restaurant will host live music, a special menu and a community toast from noon to 6 p.m.",
+          "link": "https://www.nrtoday.com/business/roseburg-downtown-little-brothers-pub-turns-50/article_b36fcb7d-7b58-4d62-a438-d3f96f2ba7af.html",
+          "publishedOn": "2026-12-04T18:34:00.000Z",
+          "wordCount": 12720,
+          "title": "Roseburg downtown Little Brothers Pub turns 50",
+          "enclosure": {
+            "url": "https://bloximages.newyork1.vip.townnews.com/nrtoday.com/content/tncms/assets/v3/editorial/c/a4/ca4007b5-cbba-461e-9316-eb321a5ced2e/6b1317d9ebb6e.image.jpg?resize=300%2C200",
+            "length": "450900",
+            "type": "image/jpeg"
+          },
+          "imageUrl": "https://bloximages.newyork1.vip.townnews.com/nrtoday.com/content/tncms/assets/v3/editorial/c/a4/ca4007b5-cbba-461e-9316-eb321a5ced2e/6b1317d9ebb6e.image.jpg?resize=300%2C200"
+        },
+        {
           "id": "http://www.nrtoday.com/tncms/asset/editorial/30003a37-7ee1-4678-b370-f3a53e67e2ab",
           "author": "ANDREW GRIFFIN NR Today",
           "description": "One of Douglas County’s largest arts and crafts gatherings will return for its 53rd year in operation when the Christmas Craft Fair opens this weekend at the Douglas County Fairgrounds.",
@@ -401,6 +426,26 @@
       "feedUrl": "https://www.theroseburgreceiver.com/rss/",
       "siteUrl": "https://www.theroseburgreceiver.com/",
       "articles": [
+        {
+          "id": "6b14d5053b5c980001699f17",
+          "author": "Joseph Ziegler",
+          "description": "The 53rd Douglas County Christmas Craft Fair brought neighbors together in Roseburg for a weekend of handmade goods, live music and holiday traditions. The Roseburg Receiver visited the fair, where more than 300 booths filled the fairgrounds.",
+          "link": "https://www.theroseburgreceiver.com/made-by-hand-shared-with-neighbors-at-the-douglas-county-christmas-craft-fair/",
+          "publishedOn": "2026-12-06T03:43:27.000Z",
+          "wordCount": 3963,
+          "title": "Made by Hand, Shared With Neighbors at the Douglas County Christmas Craft Fair",
+          "imageUrl": "https://www.theroseburgreceiver.com/content/images/size/w1200/2026/12/ttr_craft_fair33.jpg"
+        },
+        {
+          "id": "6b147ffd3b5c980001699efc",
+          "author": "Joseph Ziegler",
+          "description": "The Umpqua Fishery Enhancement Derby returns Jan. 27–30, 2027. Derby students will visit Rock Creek Fish Hatchery for the first time since the Archie Creek Fire, and the Jan. 29 dinner and auction will take place at the Douglas County Fairgrounds.",
+          "link": "https://www.theroseburgreceiver.com/umpqua-derby-to-bring-students-back-to-rock-creek-fish-hatchery-for-first-visit-since-2020/",
+          "publishedOn": "2026-12-05T21:27:50.000Z",
+          "wordCount": 3647,
+          "title": "Umpqua Derby to Bring Students Back to Rock Creek Fish Hatchery for First Visit Since 2020",
+          "imageUrl": "https://images.unsplash.com/photo-1573956869478-7f1f3bed8d14?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTc3M3wwfDF8c2VhcmNofDh8fG1lYXN1cmluZyUyMHRyb3V0fGVufDB8fHx8MTc5NjUwNTg5NHww&ixlib=rb-4.1.0&q=80&w=2000"
+        },
         {
           "id": "6b1393ff3b5c980001699e93",
           "author": "Joseph Ziegler",
@@ -690,46 +735,6 @@
           "wordCount": 3575,
           "title": "Holiday Paws & Portraits Brings Community Together In Support Of Saving Grace Humane Society",
           "imageUrl": "https://www.theroseburgreceiver.com/content/images/size/w1200/2026/12/Pet.Portraits.Joel.Melissa.Sarah-1.jpg"
-        },
-        {
-          "id": "6b1036753b5c98000169919b",
-          "author": "Joseph Ziegler",
-          "description": "The Friends of the Roseburg Public Library will host its Winter Book Sale December 3–5, featuring $1 books, 25-cent paperbacks, handcrafted book bags and half-price books on Saturday.",
-          "link": "https://www.theroseburgreceiver.com/friends-of-the-roseburg-public-library-to-host-winter-book-sale-december-3-5/",
-          "publishedOn": "2026-12-02T15:18:25.000Z",
-          "wordCount": 3531,
-          "title": "Friends of the Roseburg Public Library to Host Winter Book Sale December 3-5",
-          "imageUrl": "https://www.theroseburgreceiver.com/content/images/2026/12/library-1.png"
-        },
-        {
-          "id": "6b1033943b5c980001699172",
-          "author": "Joseph Ziegler",
-          "description": "The Roseburg Optimist Club, with support from the Douglas County Board of Commissioners, will host its annual Santa Hotline on December 8, allowing children to call Santa and share their Christmas wishes from 6 to 8 p.m.",
-          "link": "https://www.theroseburgreceiver.com/roseburg-optimist-club-brings-back-santa-hotline-on-december-8/",
-          "publishedOn": "2026-12-02T15:14:35.000Z",
-          "wordCount": 3436,
-          "title": "Roseburg Optimist Club Brings Back Santa Hotline on December 8",
-          "imageUrl": "https://www.theroseburgreceiver.com/content/images/2026/12/santa_hotline2-1-1.png"
-        },
-        {
-          "id": "6b1032883b5c9800016990d9",
-          "author": "Joseph Ziegler",
-          "description": "Governor Tina Kotek released her proposed 2027–2029 budget Tuesday, outlining $595 million in one-time investments from Oregon’s Rainy Day Fund and priorities for housing, education, economic development and essential state services.",
-          "link": "https://www.theroseburgreceiver.com/governor-kotek-unveils-oregons-2027-2029-recommended-budget/",
-          "publishedOn": "2026-12-02T15:02:52.000Z",
-          "wordCount": 3680,
-          "title": "Governor Kotek Unveils Oregon’s 2027-2029 Recommended Budget",
-          "imageUrl": "https://www.theroseburgreceiver.com/content/images/2026/12/Tina_Kotek-1.jpg"
-        },
-        {
-          "id": "6b102a893b5c980001698bd6",
-          "author": "Joseph Ziegler",
-          "description": "The Roseburg Receiver Morning Scoop",
-          "link": "https://www.theroseburgreceiver.com/morning-scoop/december-2-2026/",
-          "publishedOn": "2026-12-02T14:54:45.000Z",
-          "wordCount": 7068,
-          "title": "December 2, 2026",
-          "imageUrl": "https://www.theroseburgreceiver.com/content/images/2026/12/The-Morning-Scoop-1.png"
         }
       ]
     },
