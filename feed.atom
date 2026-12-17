@@ -2,10 +2,90 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://news.theroseburgreceiver.com/index.html</id>
     <title>The Roseburg Receiver News</title>
-    <updated>2026-12-16T20:58:44.701Z</updated>
+    <updated>2026-12-17T03:09:04.801Z</updated>
     <generator>osmosfeed 1.15.1</generator>
     <link rel="alternate" href="https://news.theroseburgreceiver.com/index.html"/>
     <link rel="self" href="https://news.theroseburgreceiver.com/feed.atom"/>
+    <entry>
+        <title type="html"><![CDATA[Four Phone Carriers Agree to Take New Steps Against Illegal Robocalls]]></title>
+        <id>6b2340c04d0a3e000194524e</id>
+        <link href="https://www.theroseburgreceiver.com/four-phone-carriers-agree-to-take-new-steps-against-illegal-robocalls/"/>
+        <updated>2026-12-17T01:58:20.000Z</updated>
+        <summary type="html"><![CDATA[Four major phone carriers have agreed to screen businesses that use their networks, watch for signs of illegal robocalls and cut off customers who fail to address those warnings, Oregon Attorney General Dan Rayfield announced Wednesday.]]></summary>
+        <author>
+            <name>Joseph Ziegler</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Douglas County Approves Cavitt Creek Park Upgrades, Accepts $3.38 Million Glendale School Safety Project and Expands Behavioral Health Funding]]></title>
+        <id>6b233d3b4d0a3e0001945232</id>
+        <link href="https://www.theroseburgreceiver.com/douglas-county-approves-cavitt-creek-park-upgrades-accepts-3-38-million-glendale-school-safety-project-and-expands-behavioral-health-funding/"/>
+        <updated>2026-12-17T01:44:41.000Z</updated>
+        <summary type="html"><![CDATA[Douglas County commissioners approved $194,800 in Cavitt Creek Park upgrades, formally accepted Glendale’s $3.38 million Safe Routes to School project and authorized an additional $274,676 for behavioral health services.]]></summary>
+        <author>
+            <name>Joseph Ziegler</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Douglas County Announces Christmas and New Year’s Day Closures]]></title>
+        <id>6b233b564d0a3e000194521c</id>
+        <link href="https://www.theroseburgreceiver.com/douglas-county-announces-christmas-and-new-years-day-closures/"/>
+        <updated>2026-12-17T01:33:21.000Z</updated>
+        <summary type="html"><![CDATA[Douglas County government offices, transfer stations and several county facilities will close on Christmas Day and New Year’s Day. Emergency services will remain operational, while county parks, campgrounds and boat ramps will remain open.]]></summary>
+        <author>
+            <name>Joseph Ziegler</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[DINT, Lane County Sheriff’s Office Seek Additional Victims in Precious Metals Fraud Investigation]]></title>
+        <id>6b233a424d0a3e0001945200</id>
+        <link href="https://www.theroseburgreceiver.com/dint-lane-county-sheriffs-office-seek-additional-victims-in-precious-metals-fraud-investigation/"/>
+        <updated>2026-12-17T01:27:30.000Z</updated>
+        <summary type="html"><![CDATA[DINT and the Lane County Sheriff’s Office are seeking additional victims of an alleged precious metals fraud scheme involving two suspects believed to have targeted vulnerable residents across Southern Oregon.]]></summary>
+        <author>
+            <name>Joseph Ziegler</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Three Douglas County sheriff's employees honored at state banquet]]></title>
+        <id>http://www.kezi.com/tncms/asset/editorial/5e763194-3eed-408e-a46c-9b54dcf2676c</id>
+        <link href="https://www.kezi.com/news/local/three-douglas-county-sheriffs-employees-honored-at-state-banquet/article_5e763194-3eed-408e-a46c-9b54dcf2676c.html"/>
+        <updated>2026-12-17T00:16:00.000Z</updated>
+        <summary type="html"><![CDATA[Three local sheriff's employees recently earned statewide recognition for their outstanding service and leadership in law enforcement.]]></summary>
+        <author>
+            <name>News Staff</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Roseburg fundraiser supports three Douglas County youth programs]]></title>
+        <id>http://www.kezi.com/tncms/asset/editorial/e0092931-c313-4c0f-b2c4-8735cfaa832c</id>
+        <link href="https://www.kezi.com/news/local/roseburg-fundraiser-supports-three-douglas-county-youth-programs/article_e0092931-c313-4c0f-b2c4-8735cfaa832c.html"/>
+        <updated>2026-12-16T23:30:00.000Z</updated>
+        <summary type="html"><![CDATA[A local drug court participant is giving back to the community by launching a fundraiser to support vulnerable youth.]]></summary>
+        <author>
+            <name>News Staff</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Two men accused in Douglas County precious metals scam probe]]></title>
+        <id>http://www.kezi.com/tncms/asset/editorial/7b3d1423-cd35-4c29-b589-0e355f8d4c47</id>
+        <link href="https://www.kezi.com/news/local/two-men-accused-in-douglas-county-precious-metals-scam-probe/article_7b3d1423-cd35-4c29-b589-0e355f8d4c47.html"/>
+        <updated>2026-12-16T23:03:00.000Z</updated>
+        <summary type="html"><![CDATA[Detectives are searching for victims of a multi-state scam after discovering a package filled with precious metals.]]></summary>
+        <author>
+            <name>News Staff</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Virtual wall tech connects Roseburg patients to specialists]]></title>
+        <id>http://www.kezi.com/tncms/asset/editorial/50b3f158-185b-41a3-b929-9a1ee10faa87</id>
+        <link href="https://www.kezi.com/news/local/virtual-wall-tech-connects-roseburg-patients-to-specialists/article_50b3f158-185b-41a3-b929-9a1ee10faa87.html"/>
+        <updated>2026-12-16T20:53:00.000Z</updated>
+        <summary type="html"><![CDATA[A local health center is launching a first-of-its-kind medical technology in Oregon to connect patients with out-of-town specialists.]]></summary>
+        <author>
+            <name>News Staff</name>
+        </author>
+    </entry>
     <entry>
         <title type="html"><![CDATA[Randy Rutschman to Speak at UVC Baseball Dinner Supporting San Diego Trip]]></title>
         <id>6b22f90a4d0a3e00019451ac</id>
@@ -237,6 +317,16 @@
         </author>
     </entry>
     <entry>
+        <title type="html"><![CDATA[Roseburg veterans home moves a step closer to $65M in funding]]></title>
+        <id>http://www.kezi.com/tncms/asset/editorial/26c46926-d727-4c59-89b1-6a5378a33a8b</id>
+        <link href="https://www.kezi.com/news/local/roseburg-veterans-home-moves-a-step-closer-to-65m-in-funding/article_26c46926-d727-4c59-89b1-6a5378a33a8b.html"/>
+        <updated>2026-12-15T19:01:00.000Z</updated>
+        <summary type="html"><![CDATA[A proposed long-term care facility for southern Oregon veterans has cleared a major federal hurdle to secure tens of millions of dollars in construction funding.]]></summary>
+        <author>
+            <name>News Staff</name>
+        </author>
+    </entry>
+    <entry>
         <title type="html"><![CDATA[ROSEBURG POLICE CITE WOMAN FOR PRIOR SECOND-DEGREE CRIMINAL TRESPASS INCIDENT]]></title>
         <id>https://kqennewsradio.com/?p=156056</id>
         <link href="https://kqennewsradio.com/2026/12/15/roseburg-police-cite-woman-for-prior-second-degree-criminal-trespass-incident/?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=roseburg-police-cite-woman-for-prior-second-degree-criminal-trespass-incident"/>
@@ -447,6 +537,16 @@
         </author>
     </entry>
     <entry>
+        <title type="html"><![CDATA[Roseburg man accused of beating his mother unconscious in home]]></title>
+        <id>http://www.kezi.com/tncms/asset/editorial/1a8fa906-b059-4bbd-b059-153f7cb3d53d</id>
+        <link href="https://www.kezi.com/news/local/roseburg-man-accused-of-beating-his-mother-unconscious-in-home/article_1a8fa906-b059-4bbd-b059-153f7cb3d53d.html"/>
+        <updated>2026-12-14T22:25:00.000Z</updated>
+        <summary type="html"><![CDATA[A Roseburg woman is hospitalized with serious injuries, and her son is in jail facing an assault charge.]]></summary>
+        <author>
+            <name>News Staff</name>
+        </author>
+    </entry>
+    <entry>
         <title type="html"><![CDATA[Roseburg Approves $7,125 for Farmers Market in $80,125 Round of Tourism Grants]]></title>
         <id>6b2067461a280c000143520a</id>
         <link href="https://www.theroseburgreceiver.com/roseburg-approves-7-125-for-farmers-market-in-80-125-round-of-tourism-grants/"/>
@@ -654,16 +754,6 @@
         <summary type="html"><![CDATA[December 13, 2026 4:40 p.m.   A Glide man was jailed for multiple charges and a warrant on Thursday night. An Oregon State Police report said just after 8:00 p.m. troopers initiated a traffic stop on a vehicle near the intersection of Garden Vallely Boulevard and Northeast Walnut Street. The driver was found to be impaired...]]></summary>
         <author>
             <name>Kyle Bailey</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Bounced check for Ram truck leads to two arrests in Roseburg]]></title>
-        <id>http://www.kezi.com/tncms/asset/editorial/9d0b9b15-b178-4f55-b08b-98c8514f5e9c</id>
-        <link href="https://www.kezi.com/news/local/bounced-check-for-ram-truck-leads-to-two-arrests-in-roseburg/article_9d0b9b15-b178-4f55-b08b-98c8514f5e9c.html"/>
-        <updated>2026-12-07T18:40:00.000Z</updated>
-        <summary type="html"><![CDATA[Two men face felony charges after police say they refused to return a truck purchased with a fraudulent check from a local dealership, according to the Roseburg Police Department.]]></summary>
-        <author>
-            <name>News Staff</name>
         </author>
     </entry>
 </feed>
