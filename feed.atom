@@ -2,10 +2,40 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://news.theroseburgreceiver.com/index.html</id>
     <title>The Roseburg Receiver News</title>
-    <updated>2026-12-20T17:09:20.829Z</updated>
+    <updated>2026-12-20T22:14:32.269Z</updated>
     <generator>osmosfeed 1.15.1</generator>
     <link rel="alternate" href="https://news.theroseburgreceiver.com/index.html"/>
     <link rel="self" href="https://news.theroseburgreceiver.com/feed.atom"/>
+    <entry>
+        <title type="html"><![CDATA[Roseburg Warming Center Opens Monday Night as Cold Temperatures Move In]]></title>
+        <id>6b281cbc4d0a3e00019460ef</id>
+        <link href="https://www.theroseburgreceiver.com/roseburg-warming-center-opens-monday-night-as-cold-temperatures-move-in/"/>
+        <updated>2026-12-20T18:23:44.000Z</updated>
+        <summary type="html"><![CDATA[UCAN is opening the Roseburg Warming Center Monday night, Dec. 21, at St. Joseph's Catholic Church gymnasium. Check-in runs 6 to 9 p.m., and no one can enter after doors close.]]></summary>
+        <author>
+            <name>Joseph Ziegler</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Bedroom Fire Displaces Adult and Toddler in Sutherlin]]></title>
+        <id>6b2812f24d0a3e00019460d7</id>
+        <link href="https://www.theroseburgreceiver.com/bedroom-fire-displaces-adult-and-toddler-in-sutherlin/"/>
+        <updated>2026-12-20T17:43:41.000Z</updated>
+        <summary type="html"><![CDATA[Firefighters kept an early Saturday fire to one upstairs bedroom of a two-story home on Buttercup Lane in Sutherlin. An adult and a toddler were displaced, and the cause is under investigation.]]></summary>
+        <author>
+            <name>Joseph Ziegler</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[ROSEBURG WARMING CENTER TO ACTIVATE FOR MONDAY NIGHT]]></title>
+        <id>https://kqennewsradio.com/?p=156265</id>
+        <link href="https://kqennewsradio.com/2026/12/20/roseburg-warming-center-to-activate-for-monday-night/?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=roseburg-warming-center-to-activate-for-monday-night"/>
+        <updated>2026-12-20T17:29:56.000Z</updated>
+        <summary type="html"><![CDATA[December 20 , 2026 9:30 a.m.  The United Community Action Network has activated the Roseburg Warming Center for Monday night, due to cold overnight temperatures in the forecast. The center is in the gymnasium of St. Joseph’s Catholic Church at 630 West Stanton Street in Roseburg. Check-in and a meal are available from 6:00 p.m....]]></summary>
+        <author>
+            <name>Kyle Bailey</name>
+        </author>
+    </entry>
     <entry>
         <title type="html"><![CDATA[SUTHERLIN FIRE DEPARTMENT RESPONDS TO EARLY MORNING FIRE SATURDAY]]></title>
         <id>https://kqennewsradio.com/?p=156260</id>
