@@ -357,36 +357,6 @@
             "type": "image/jpeg"
           },
           "imageUrl": "https://bloximages.newyork1.vip.townnews.com/nrtoday.com/content/tncms/assets/v3/editorial/b/d7/bd7528ce-9174-4556-bcfc-6bdb9d977419/688023b169225.image.jpg?resize=300%2C200"
-        },
-        {
-          "id": "http://www.nrtoday.com/tncms/asset/editorial/d6693fb8-ad31-4681-bb80-106dbaa1e2b7",
-          "author": "ANDREW GRIFFIN NR Today",
-          "description": "Michael Baker. Jessie Lee. Amy Fenton. Dean “Bam Bam” Hoyle. Kaley Stocks. Andrew Smedley. Leslie Harding.",
-          "link": "https://www.nrtoday.com/news/vigil-held-in-roseburg-for-national-homeless-persons-memorial-day/article_d6693fb8-ad31-4681-bb80-106dbaa1e2b7.html",
-          "publishedOn": "2026-12-21T20:27:00.000Z",
-          "wordCount": 13542,
-          "title": "Vigil held in Roseburg for National Homeless Persons' Memorial Day",
-          "enclosure": {
-            "url": "https://bloximages.newyork1.vip.townnews.com/nrtoday.com/content/tncms/assets/v3/editorial/3/2f/32f99007-cd17-4cb1-8a32-2217eaede998/6b29d9936a340.image.jpg?resize=300%2C200",
-            "length": "159371",
-            "type": "image/jpeg"
-          },
-          "imageUrl": "https://bloximages.newyork1.vip.townnews.com/nrtoday.com/content/tncms/assets/v3/editorial/3/2f/32f99007-cd17-4cb1-8a32-2217eaede998/6b29d9936a340.image.jpg?resize=300%2C200"
-        },
-        {
-          "id": "http://www.nrtoday.com/tncms/asset/editorial/f8b641ee-6532-4fb7-8bf5-a91a51957ab6",
-          "author": "ANDREW GRIFFIN NR Today",
-          "description": "Four years since the opening of Douglas County's only Space Age Fuel location, Plans are underway to build a new Space Age Fuel travel center, truck stop and convenience store in Sutherlin.",
-          "link": "https://www.nrtoday.com/business/space-age-fuel-to-open-travel-center-truck-stop-and-convenience-store-in-sutherlin/article_f8b641ee-6532-4fb7-8bf5-a91a51957ab6.html",
-          "publishedOn": "2026-12-21T17:41:00.000Z",
-          "wordCount": 12507,
-          "title": "Space Age Fuel to open travel center, truck stop and convenience store in Sutherlin",
-          "enclosure": {
-            "url": "https://bloximages.newyork1.vip.townnews.com/nrtoday.com/content/tncms/assets/v3/editorial/b/ac/bac177ba-5293-5f80-aef5-8c5685f25f41/62e227c8127ea.image.jpg?resize=300%2C200",
-            "length": "294674",
-            "type": "image/jpeg"
-          },
-          "imageUrl": "https://bloximages.newyork1.vip.townnews.com/nrtoday.com/content/tncms/assets/v3/editorial/b/ac/bac177ba-5293-5f80-aef5-8c5685f25f41/62e227c8127ea.image.jpg?resize=300%2C200"
         }
       ]
     },
@@ -401,6 +371,16 @@
       "feedUrl": "https://www.theroseburgreceiver.com/rss/",
       "siteUrl": "https://www.theroseburgreceiver.com/",
       "articles": [
+        {
+          "id": "6b3011a64d0a3e0001947b1f",
+          "author": "Joseph Ziegler",
+          "description": "Oregon State Police have identified the 19-year-old Eugene truck driver who died in Tuesday’s crash on Interstate 5 north of Cottage Grove. The crash temporarily closed both northbound lanes and injured one passenger in a van transporting patients from a care facility.",
+          "link": "https://www.theroseburgreceiver.com/19-year-old-eugene-truck-driver-dies-in-crash-that-closed-northbound-i-5-near-cottage-grove/",
+          "publishedOn": "2026-12-26T19:34:34.000Z",
+          "wordCount": 3564,
+          "title": "19-Year-Old Eugene Truck Driver Dies in Crash That Closed Northbound I-5 Near Cottage Grove",
+          "imageUrl": "https://www.theroseburgreceiver.com/content/images/size/w1200/2026/12/19-Year-Old-Eugene-Truck-Driver-Dies-in-Crash-That-Closed-Northbound-I-5-Near-Cottage-Grove-1.png"
+        },
         {
           "id": "6b2da8a74d0a3e0001947afa",
           "author": "Joseph Ziegler",
