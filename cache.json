@@ -129,26 +129,6 @@
           "wordCount": 2608,
           "title": "WINTER STORM WARNING UNTIL 10:00 P.M. SATURDAY",
           "imageUrl": "https://media.kqennewsradio.com/wp-content/uploads/20261226124238/WXSatam.png"
-        },
-        {
-          "id": "https://kqennewsradio.com/?p=156488",
-          "author": "Kyle Bailey",
-          "description": "December 25, 2026 7:50 a.m.  A Coastal Flood Advisory remains in effect from 9:00 a.m. to 3:00 p.m. on Friday. Forecasters at the National Weather Service in Medford said near 3.0 feet of inundation above normal high tide is expected. The Advisory area includes the beaches and low-lying areas along the shorelines of Douglas, Coos...",
-          "link": "https://kqennewsradio.com/2026/12/25/coastal-flood-advisory-for-friday-from-900-a-m-to-300-p-m/?utm_source=rss&utm_medium=rss&utm_campaign=coastal-flood-advisory-for-friday-from-900-a-m-to-300-p-m",
-          "publishedOn": "2026-12-25T15:50:20.000Z",
-          "wordCount": 2712,
-          "title": "COASTAL FLOOD ADVISORY FOR FRIDAY FROM 9:00 A.M. TO 3:00 P.M.",
-          "imageUrl": "https://media.kqennewsradio.com/wp-content/uploads/20261225143643/Christmas.png"
-        },
-        {
-          "id": "https://kqennewsradio.com/?p=156485",
-          "author": "Kyle Bailey",
-          "description": "December 25, 2026 7:30 a.m.  A Winter Storm Warning remains in effect above 4,500 feet from 1:00 a.m. to 10:00 a.m. Saturday. Forecasters at the National Weather Service in Medford said heavy snow is expected. Total snow accumulations of up to 12 inches, except between 11 and 14 inches in Crater Lake National Park, Diamond...",
-          "link": "https://kqennewsradio.com/2026/12/25/winter-storm-warning-above-4500-feet-starting-at-100-a-m-saturday/?utm_source=rss&utm_medium=rss&utm_campaign=winter-storm-warning-above-4500-feet-starting-at-100-a-m-saturday",
-          "publishedOn": "2026-12-25T15:36:59.000Z",
-          "wordCount": 2649,
-          "title": "WINTER STORM WARNING ABOVE 4,500 FEET STARTING AT 1:00 A.M. SATURDAY",
-          "imageUrl": "https://media.kqennewsradio.com/wp-content/uploads/20261225143643/Christmas.png"
         }
       ]
     },
@@ -164,19 +144,19 @@
       "siteUrl": "https://www.nrtoday.com/search/?f=rss&t=article&c=news/local&l=50&s=start_time&sd=desc",
       "articles": [
         {
-          "id": "http://www.nrtoday.com/tncms/asset/editorial/5c54d1fa-02e6-45aa-9d43-d6c0fe2adb43",
+          "id": "http://www.nrtoday.com/tncms/asset/editorial/cac2e557-d273-41c8-a8bf-63b41fafb174",
           "author": "ANDREW GRIFFIN NR Today",
-          "description": "For nearly 60 years, the Southern Oregon-based grocery company Sherm's Markets has operated under the stewardship of the Olsrud family. In 2027, the business will find itself under new ownership.",
-          "link": "https://www.nrtoday.com/business/sherms-markets-finalizes-sale-to-california-based-paq-inc/article_5c54d1fa-02e6-45aa-9d43-d6c0fe2adb43.html",
-          "publishedOn": "2026-12-24T19:45:00.000Z",
-          "wordCount": 12553,
-          "title": "Sherm's Markets finalizes sale to California-based PAQ,Inc.",
+          "description": "As a pending April rate increase for Pacific Power customers looms, the company has announced a rate decrease for residential and industrial customers to kick off the new year.",
+          "link": "https://www.nrtoday.com/news/pacific-power-rates-to-decrease-in-january-before-potential-april-increase/article_cac2e557-d273-41c8-a8bf-63b41fafb174.html",
+          "publishedOn": "2026-12-28T21:10:00.000Z",
+          "wordCount": 12491,
+          "title": "Pacific Power rates to decrease in January before potential April increase",
           "enclosure": {
-            "url": "https://bloximages.newyork1.vip.townnews.com/nrtoday.com/content/tncms/assets/v3/editorial/c/e3/ce344400-c96e-4148-91a0-cad0fc3566e6/6b195f7467f6f.image.webp?resize=300%2C210",
-            "length": "52940",
-            "type": "application/octet-stream"
+            "url": "https://bloximages.newyork1.vip.townnews.com/nrtoday.com/content/tncms/assets/v3/editorial/7/39/739947e9-aadc-4e91-8f84-0bc20e81dd3b/5deebac09880d.image.jpg?resize=300%2C225",
+            "length": "398319",
+            "type": "image/jpeg"
           },
-          "imageUrl": "https://bloximages.newyork1.vip.townnews.com/nrtoday.com/content/tncms/assets/v3/editorial/c/e3/ce344400-c96e-4148-91a0-cad0fc3566e6/6b195f7467f6f.image.webp?crop=1031%2C541%2C0%2C89"
+          "imageUrl": "https://bloximages.newyork1.vip.townnews.com/nrtoday.com/content/tncms/assets/v3/editorial/7/39/739947e9-aadc-4e91-8f84-0bc20e81dd3b/5deebac09880d.image.jpg?resize=300%2C225"
         }
       ]
     },
@@ -191,6 +171,26 @@
       "feedUrl": "https://www.theroseburgreceiver.com/rss/",
       "siteUrl": "https://www.theroseburgreceiver.com/",
       "articles": [
+        {
+          "id": "6b3309fb4d0a3e000194811a",
+          "author": "Joseph Ziegler",
+          "description": "A 38-year-old Idleyld Park man died early Christmas Eve after his pickup went off Highway 138 East near milepost 55, traveled down an embankment and struck a tree. Oregon State Police said the crash affected traffic for approximately five hours.",
+          "link": "https://www.theroseburgreceiver.com/idleyld-park-man-killed-in-christmas-eve-crash-on-highway-138-east/",
+          "publishedOn": "2026-12-29T01:27:14.000Z",
+          "wordCount": 3447,
+          "title": "Idleyld Park Man Killed in Christmas Eve Crash on Highway 138 East",
+          "imageUrl": "https://www.theroseburgreceiver.com/content/images/size/w1200/2026/12/OR_138E_at_Clearwater_River_-36256140884-.jpg"
+        },
+        {
+          "id": "6b3308394d0a3e0001948108",
+          "author": "Joseph Ziegler",
+          "description": "Michael Eric Kronmiller, 46, of Eugene, died Christmas morning after his SUV struck a guardrail and rolled into Sand Creek along Highway 99 in Douglas County. Oregon State Police said it was unclear why the SUV left the road.",
+          "link": "https://www.theroseburgreceiver.com/eugene-man-dies-in-christmas-morning-crash-on-highway-99-in-douglas-county/",
+          "publishedOn": "2026-12-29T01:14:34.000Z",
+          "wordCount": 3456,
+          "title": "Eugene Man Dies in Christmas Morning Crash on Highway 99 in Douglas County",
+          "imageUrl": "https://www.theroseburgreceiver.com/content/images/size/w1200/2026/12/Oregon-State-Police-cruiser-in-evergreen-forest.png"
+        },
         {
           "id": "6b32dbf74d0a3e00019480eb",
           "author": "Joseph Ziegler",
@@ -299,49 +299,19 @@
       "siteUrl": "https://www.kezi.com/search/?q=roseburg&f=rss&t=article&c=news&l=50&s=start_time&sd=desc",
       "articles": [
         {
-          "id": "http://www.kezi.com/tncms/asset/editorial/e4bce425-423f-4cb4-a6d1-73954b1c4713",
-          "author": "News Staff",
-          "description": "Winter weather is blocking vehicle access to a popular local destination in the Umpqua National Forest.",
-          "link": "https://www.kezi.com/news/local/winter-storm-forces-closure-of-umpqua-hot-springs-road-in-douglas-county/article_e4bce425-423f-4cb4-a6d1-73954b1c4713.html",
-          "publishedOn": "2026-12-24T22:44:00.000Z",
-          "wordCount": 8184,
-          "title": "Winter storm forces closure of Umpqua Hot Springs road in Douglas County",
+          "id": "http://www.kezi.com/tncms/asset/editorial/fc00a7fc-ef63-4e4e-99c0-7f0af321c9d7",
+          "author": "News staff",
+          "description": "An Idleyld Park motorist died after his pickup truck went off the road and struck a tree along Highway 138E. State police are investigating what caused the vehicle to plunge down an embankment.",
+          "link": "https://www.kezi.com/news/details-released-in-deadly-christmas-eve-crash/article_fc00a7fc-ef63-4e4e-99c0-7f0af321c9d7.html",
+          "publishedOn": "2026-12-29T01:31:00.000Z",
+          "wordCount": 8153,
+          "title": "Details released in deadly Christmas Eve Crash",
           "enclosure": {
-            "url": "https://bloximages.newyork1.vip.townnews.com/kezi.com/content/tncms/assets/v3/editorial/a/9d/a9d57d74-14ea-11ed-9149-5f69deecbebd/62ed5e73291a6.image.jpg?resize=300%2C225",
-            "length": "158103",
+            "url": "https://bloximages.newyork1.vip.townnews.com/kezi.com/content/tncms/assets/v3/editorial/c/e7/ce728584-91ad-11ec-8c91-43cb97c62e88/6211305500c2e.image.jpg?resize=300%2C169",
+            "length": "66061",
             "type": "image/jpeg"
           },
-          "imageUrl": "https://bloximages.newyork1.vip.townnews.com/kezi.com/content/tncms/assets/v3/editorial/a/9d/a9d57d74-14ea-11ed-9149-5f69deecbebd/62ed5e73291a6.image.jpg?resize=300%2C225"
-        },
-        {
-          "id": "http://www.kezi.com/tncms/asset/editorial/740bf523-44b8-4fec-bcfe-0376b11eba20",
-          "author": "News Staff",
-          "description": "State fishery managers are banning the harvest of wild spring Chinook salmon on a major Oregon waterway to protect struggling fish populations.",
-          "link": "https://www.kezi.com/news/local/umpqua-river-salmon-harvest-restricted-after-record-low-returns/article_740bf523-44b8-4fec-bcfe-0376b11eba20.html",
-          "publishedOn": "2026-12-24T19:50:00.000Z",
-          "wordCount": 8327,
-          "title": "Umpqua River salmon harvest restricted after record low returns",
-          "enclosure": {
-            "url": "https://bloximages.newyork1.vip.townnews.com/kezi.com/content/tncms/assets/v3/editorial/4/52/452d5cca-71e1-11ee-9747-d3ed06c20ba9/6536d52584bad.image.jpg?resize=300%2C214",
-            "length": "128918",
-            "type": "image/jpeg"
-          },
-          "imageUrl": "https://bloximages.newyork1.vip.townnews.com/kezi.com/content/tncms/assets/v3/editorial/4/52/452d5cca-71e1-11ee-9747-d3ed06c20ba9/6536d52584bad.image.jpg?resize=300%2C214"
-        },
-        {
-          "id": "http://www.kezi.com/tncms/asset/editorial/bb9ebea8-27df-4484-b002-02197833bca9",
-          "author": "News Staff",
-          "description": "Two men face numerous drug and weapon charges following a narcotics investigation that ended with a physical struggle and a detective being struck by thrown objects.",
-          "link": "https://www.kezi.com/news/local/two-accused-of-dealing-meth-near-a-roseburg-school/article_bb9ebea8-27df-4484-b002-02197833bca9.html",
-          "publishedOn": "2026-12-24T19:14:00.000Z",
-          "wordCount": 8318,
-          "title": "Two accused of dealing meth near a Roseburg school",
-          "enclosure": {
-            "url": "https://bloximages.newyork1.vip.townnews.com/kezi.com/content/tncms/assets/v3/editorial/f/c7/fc7417dc-ec49-47e0-8c9c-14902aff99ae/6b2d703e7c2c6.image.jpg?resize=300%2C162",
-            "length": "210081",
-            "type": "image/jpeg"
-          },
-          "imageUrl": "https://bloximages.newyork1.vip.townnews.com/kezi.com/content/tncms/assets/v3/editorial/f/c7/fc7417dc-ec49-47e0-8c9c-14902aff99ae/6b2d703e7c2c6.image.jpg?resize=300%2C162"
+          "imageUrl": "https://bloximages.newyork1.vip.townnews.com/kezi.com/content/tncms/assets/v3/editorial/c/e7/ce728584-91ad-11ec-8c91-43cb97c62e88/6211305500c2e.image.jpg?resize=300%2C169"
         }
       ]
     }
