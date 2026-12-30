@@ -6,6 +6,31 @@
       "siteUrl": "https://kqennewsradio.com",
       "articles": [
         {
+          "id": "https://kqennewsradio.com/?p=156601",
+          "author": "Kyle Bailey",
+          "description": "December 29, 2026 3:40 p.m.  On Tuesday, Senators Ron Wyden and Jeff Merkley joined with 16 Democratic colleagues in a letter to President Donald Trump demanding answers about his administration’s military operation in Cuba following the recent airstrikes by U.S. Southern Command on a naval shipyard in the Port of Havana. A joint release said...",
+          "link": "https://kqennewsradio.com/2026/12/29/wyden-and-merkley-demand-answers-from-president-trump-on-u-s-military-action-in-cuba/?utm_source=rss&utm_medium=rss&utm_campaign=wyden-and-merkley-demand-answers-from-president-trump-on-u-s-military-action-in-cuba",
+          "publishedOn": "2026-12-29T23:42:46.000Z",
+          "wordCount": 2753,
+          "title": "WYDEN AND MERKLEY DEMAND ANSWERS FROM PRESIDENT TRUMP ON U.S. MILITARY ACTION IN CUBA",
+          "imageUrl": "https://media.kqennewsradio.com/wp-content/uploads/20250819191341/SenatorWyden.jpg"
+        },
+        {
+          "id": "https://kqennewsradio.com/?p=156597",
+          "author": "Kyle Bailey",
+          "description": "State Representative Court Boice looks ahead toward the 2026 session of the Oregon State Legislature.",
+          "link": "https://kqennewsradio.com/2026/12/29/inside-douglas-county-12-29-26/?utm_source=rss&utm_medium=rss&utm_campaign=inside-douglas-county-12-29-26",
+          "publishedOn": "2026-12-29T21:06:06.000Z",
+          "wordCount": 2529,
+          "title": "INSIDE DOUGLAS COUNTY 12.29.26",
+          "enclosure": {
+            "url": "https://media.kqennewsradio.com/wp-content/uploads/20261229200340/IDC-12-29-26.mp3",
+            "length": "21622637",
+            "type": "audio/mpeg"
+          },
+          "imageUrl": "https://media.kqennewsradio.com/wp-content/uploads/20230727202331/Court-Boice-Headshot-e1675857798718.jpg"
+        },
+        {
           "id": "https://kqennewsradio.com/?p=156592",
           "author": "Kyle Bailey",
           "description": "December 29, 2026 10:45 a.m.  A Winter Weather Advisory is in effect for mountain areas in parts of southern Oregon through Friday morning at 4:00 a.m. Forecasters at the National Weather Service in Medford said snow is expected with total snow accumulations between 8 and 16 inches. Winds will gust as high as 40 miles...",
@@ -214,26 +239,6 @@
             "type": "audio/mpeg"
           },
           "imageUrl": "https://media.kqennewsradio.com/wp-content/uploads/20261228161515/THomas-6-e1798478132555.jpg"
-        },
-        {
-          "id": "https://kqennewsradio.com/?p=156493",
-          "author": "Kyle Bailey",
-          "description": "December 26, 2026 5:50 a.m.  A Coastal Flood Advisory remains in effect from 9:00 a.m. to 3:00 p.m. on Saturday. Forecasters at the National Weather Service in Medford said peak inundation above high tide of around 3.0 feet is expected. The Advisory area includes the beaches and low-lying areas along the shorelines of Douglas, Coos...",
-          "link": "https://kqennewsradio.com/2026/12/26/coastal-flood-advisory-for-saturday/?utm_source=rss&utm_medium=rss&utm_campaign=coastal-flood-advisory-for-saturday",
-          "publishedOn": "2026-12-26T13:51:21.000Z",
-          "wordCount": 2697,
-          "title": "COASTAL FLOOD ADVISORY FOR SATURDAY",
-          "imageUrl": "https://media.kqennewsradio.com/wp-content/uploads/20261226124238/WXSatam.png"
-        },
-        {
-          "id": "https://kqennewsradio.com/?p=156490",
-          "author": "Kyle Bailey",
-          "description": "December 26, 2026 5:40 a.m.  A Winter Storm Warning remains in effect until 10:00 p.m. Saturday for mountain areas in parts of southern Oregon. Forecasters at the National Weather Service in Medford said heavy snow is expected. Total snow accumulations of 6 to 12 inches, except around 15 inches in Crater Lake National Park, and...",
-          "link": "https://kqennewsradio.com/2026/12/26/winter-storm-warning-until-1000-p-m-saturday-2/?utm_source=rss&utm_medium=rss&utm_campaign=winter-storm-warning-until-1000-p-m-saturday-2",
-          "publishedOn": "2026-12-26T13:42:53.000Z",
-          "wordCount": 2608,
-          "title": "WINTER STORM WARNING UNTIL 10:00 P.M. SATURDAY",
-          "imageUrl": "https://media.kqennewsradio.com/wp-content/uploads/20261226124238/WXSatam.png"
         }
       ]
     },
@@ -270,6 +275,16 @@
       "feedUrl": "https://southernoregonbusiness.com/feed",
       "siteUrl": "https://southernoregonbusiness.com/",
       "articles": [
+        {
+          "id": "https://southernoregonbusiness.com/?p=9354",
+          "author": "Jim Teece",
+          "description": "By Josh Crimin Several conflicting trends have been shaping workers’ compensation in recent years, and Oregon employers have the advantage over those in other states in managing them effectively. Even so, it’s never been more important to for them to build and maintain a strong safety culture and follow critical best practices to manage workers’…\nThe post Oregon’s Employers Advantaged on Workers’ Comp, But Strengthened Guardrails Help appeared first on Southern Oregon Business Journal.",
+          "link": "https://southernoregonbusiness.com/oregons-employers-advantaged-on-workers-comp-but-strengthened-guardrails-help/",
+          "publishedOn": "2026-12-30T00:26:32.000Z",
+          "wordCount": 3768,
+          "title": "Oregon’s Employers Advantaged on Workers’ Comp, But Strengthened Guardrails Help",
+          "imageUrl": "https://southernoregonbusiness.com/wp-content/uploads/2026/12/Workers-safety-Photo.jpeg"
+        },
         {
           "id": "https://southernoregonbusiness.com/?p=9338",
           "author": "Jim Teece",
@@ -347,6 +362,26 @@
       "feedUrl": "https://www.theroseburgreceiver.com/rss/",
       "siteUrl": "https://www.theroseburgreceiver.com/",
       "articles": [
+        {
+          "id": "6b3451944d0a3e00019486ee",
+          "author": "Joseph Ziegler",
+          "description": "A federal sunset-to-sunrise riding curfew took effect December 29 across the Oregon Dunes National Recreation Area, including Winchester Bay. The Coos County Sheriff’s Office says deputies will continue to emphasize education before enforcement.",
+          "link": "https://www.theroseburgreceiver.com/sunset-to-sunrise-riding-curfew-takes-effect-at-oregon-dunes-including-winchester-bay/",
+          "publishedOn": "2026-12-30T00:36:23.000Z",
+          "wordCount": 3711,
+          "title": "Sunset-to-Sunrise Riding Curfew Takes Effect at Oregon Dunes, Including Winchester Bay",
+          "imageUrl": "https://images.unsplash.com/photo-1601614740250-095f32be3cf0?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTc3M3wwfDF8c2VhcmNofDV8fGF0diUyMGR1bmVzfGVufDB8fHx8MTc5ODU5MDkxOXww&ixlib=rb-4.1.0&q=80&w=2000"
+        },
+        {
+          "id": "6b344f1c4d0a3e00019486d9",
+          "author": "Joseph Ziegler",
+          "description": "The Ford Family Foundation is hiring an accounting associate in Roseburg to handle payroll and accounts payable. The hybrid position pays $29 to $31 an hour, depending on experience. Applications are due by noon Jan. 22, 2027, but the posting may close sooner.",
+          "link": "https://www.theroseburgreceiver.com/the-ford-family-foundation-hiring-accounting-associate-in-roseburg/",
+          "publishedOn": "2026-12-30T00:26:55.000Z",
+          "wordCount": 3348,
+          "title": "The Ford Family Foundation Hiring Accounting Associate in Roseburg",
+          "imageUrl": "https://www.theroseburgreceiver.com/content/images/size/w1200/2026/12/fff_entrance.png"
+        },
         {
           "id": "6b33e1044d0a3e0001948693",
           "author": "The Roseburg Receiver",
