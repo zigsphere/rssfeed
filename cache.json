@@ -424,16 +424,6 @@
             "type": "audio/mpeg"
           },
           "imageUrl": "https://media.kqennewsradio.com/wp-content/uploads/20261229161118/jay-e1798564292634.jpg"
-        },
-        {
-          "id": "https://kqennewsradio.com/?p=156567",
-          "author": "Kyle Bailey",
-          "description": "December 29, 2026 3:50 a.m.  A Wind Advisory remains in effects for parts of southern Oregon from 9:00 a.m. to 6:00 p.m. on Tuesday. Forecasters at the National Weather Service in Medford said southeast winds of 20 to 30 miles per hour with gusts up to 50 miles per hour are expected. The Advisory area...",
-          "link": "https://kqennewsradio.com/2026/12/29/wind-advisory-for-parts-of-southern-oregon-from-900-a-m-to-600-p-m-tuesday/?utm_source=rss&utm_medium=rss&utm_campaign=wind-advisory-for-parts-of-southern-oregon-from-900-a-m-to-600-p-m-tuesday",
-          "publishedOn": "2026-12-29T11:40:47.000Z",
-          "wordCount": 2622,
-          "title": "WIND ADVISORY FOR PARTS OF SOUTHERN OREGON FROM 9:00 A.M. TO 6:00 P.M. TUESDAY",
-          "imageUrl": "https://media.kqennewsradio.com/wp-content/uploads/20261229104035/Tuesdaywind.png"
         }
       ]
     },
@@ -572,6 +562,26 @@
       "feedUrl": "https://www.theroseburgreceiver.com/rss/",
       "siteUrl": "https://www.theroseburgreceiver.com/",
       "articles": [
+        {
+          "id": "6b3865c14d0a3e00019493cc",
+          "author": "Joseph Ziegler",
+          "description": "Diamond Lake Resort is asking for letters of support by Jan. 7 to help keep crews removing invasive tui chub in 2027 and 2028. ODFW says funding for the work will run out early this year.",
+          "link": "https://www.theroseburgreceiver.com/diamond-lake-resort-seeks-public-support-as-funding-runs-out-for-invasive-fish-removal/",
+          "publishedOn": "2027-01-02T02:57:00.000Z",
+          "wordCount": 3840,
+          "title": "Diamond Lake Resort Seeks Public Support as Funding Runs Out for Invasive Fish Removal",
+          "imageUrl": "https://www.theroseburgreceiver.com/content/images/size/w1200/2027/01/Diamond_lake_swart_odfw_-15275505010-.jpg"
+        },
+        {
+          "id": "6b3860644d0a3e00019493ad",
+          "author": "Joseph Ziegler",
+          "description": "A federal judge has upheld a plan to kill up to 452,583 barred owls over 30 years to protect spotted owls. Roseburg-based Umpqua Watersheds supported the plan, while animal welfare organizations are considering an appeal.",
+          "link": "https://www.theroseburgreceiver.com/federal-judge-upholds-plan-to-kill-up-to-452-583-barred-owls-over-30-years-to-protect-spotted-owls/",
+          "publishedOn": "2027-01-02T02:38:48.000Z",
+          "wordCount": 4141,
+          "title": "Federal Judge Upholds Plan to Kill Up to 452,583 Barred Owls Over 30 Years to Protect Spotted Owls",
+          "imageUrl": "https://images.unsplash.com/photo-1517517666444-6978df380b74?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTc3M3wwfDF8c2VhcmNofDV8fGJhcnJlZCUyMG93bHxlbnwwfHx8fDE3OTg4NTc0NjV8MA&ixlib=rb-4.1.0&q=80&w=2000"
+        },
         {
           "id": "6b36dd964d0a3e0001949362",
           "author": "Joseph Ziegler",
@@ -811,36 +821,6 @@
           "wordCount": 3924,
           "title": "Police Log: December 28, 2026",
           "imageUrl": "https://www.theroseburgreceiver.com/content/images/size/w1200/2026/12/police_lights2-16.jpg"
-        },
-        {
-          "id": "6b33c9054d0a3e00019485d5",
-          "author": "Joseph Ziegler",
-          "description": "A Wind Advisory is in effect for portions of Douglas County from 9 a.m. to 3 p.m. Tuesday, with southeast winds of 20 to 30 mph and gusts up to 50 mph. Downed tree limbs and scattered power outages are possible.",
-          "link": "https://www.theroseburgreceiver.com/wind-advisory-issued-for-douglas-county-with-gusts-up-to-50-mph-expected/",
-          "publishedOn": "2026-12-29T14:52:46.000Z",
-          "wordCount": 3513,
-          "title": "Wind Advisory Issued for Douglas County With Gusts Up to 50 MPH Expected",
-          "imageUrl": "https://images.unsplash.com/photo-1505672678657-cc7037095e60?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTc3M3wwfDF8c2VhcmNofDF8fHdpbmR8ZW58MHx8fHwxNzk4NTU1OTE1fDA&ixlib=rb-4.1.0&q=80&w=2000"
-        },
-        {
-          "id": "6b33c8614d0a3e00019485a9",
-          "author": "Joseph Ziegler",
-          "description": "Oregon U.S. Sen. Ron Wyden condemned the Trump administration’s reported military strike on Cuba Monday, criticizing the use of military force without congressional approval.",
-          "link": "https://www.theroseburgreceiver.com/wyden-condemns-trump-administrations-military-strike-on-cuba/",
-          "publishedOn": "2026-12-29T14:51:36.000Z",
-          "wordCount": 3444,
-          "title": "Wyden Condemns Trump Administration’s Military Strike on Cuba",
-          "imageUrl": "https://www.theroseburgreceiver.com/content/images/size/w1200/2026/12/us_capitol.jpeg"
-        },
-        {
-          "id": "6b33beda4d0a3e0001948138",
-          "author": "Joseph Ziegler",
-          "description": "The Roseburg Receiver Morning Scoop",
-          "link": "https://www.theroseburgreceiver.com/morning-scoop/december-29-2026/",
-          "publishedOn": "2026-12-29T14:44:00.000Z",
-          "wordCount": 7149,
-          "title": "December 29, 2026",
-          "imageUrl": "https://www.theroseburgreceiver.com/content/images/2026/12/The-Morning-Scoop-19.png"
         }
       ]
     },

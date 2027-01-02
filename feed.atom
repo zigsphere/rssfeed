@@ -2,10 +2,30 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://news.theroseburgreceiver.com/index.html</id>
     <title>The Roseburg Receiver News</title>
-    <updated>2027-01-01T19:43:34.960Z</updated>
+    <updated>2027-01-02T03:17:16.595Z</updated>
     <generator>osmosfeed 1.15.1</generator>
     <link rel="alternate" href="https://news.theroseburgreceiver.com/index.html"/>
     <link rel="self" href="https://news.theroseburgreceiver.com/feed.atom"/>
+    <entry>
+        <title type="html"><![CDATA[Diamond Lake Resort Seeks Public Support as Funding Runs Out for Invasive Fish Removal]]></title>
+        <id>6b3865c14d0a3e00019493cc</id>
+        <link href="https://www.theroseburgreceiver.com/diamond-lake-resort-seeks-public-support-as-funding-runs-out-for-invasive-fish-removal/"/>
+        <updated>2027-01-02T02:57:00.000Z</updated>
+        <summary type="html"><![CDATA[Diamond Lake Resort is asking for letters of support by Jan. 7 to help keep crews removing invasive tui chub in 2027 and 2028. ODFW says funding for the work will run out early this year.]]></summary>
+        <author>
+            <name>Joseph Ziegler</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Federal Judge Upholds Plan to Kill Up to 452,583 Barred Owls Over 30 Years to Protect Spotted Owls]]></title>
+        <id>6b3860644d0a3e00019493ad</id>
+        <link href="https://www.theroseburgreceiver.com/federal-judge-upholds-plan-to-kill-up-to-452-583-barred-owls-over-30-years-to-protect-spotted-owls/"/>
+        <updated>2027-01-02T02:38:48.000Z</updated>
+        <summary type="html"><![CDATA[A federal judge has upheld a plan to kill up to 452,583 barred owls over 30 years to protect spotted owls. Roseburg-based Umpqua Watersheds supported the plan, while animal welfare organizations are considering an appeal.]]></summary>
+        <author>
+            <name>Joseph Ziegler</name>
+        </author>
+    </entry>
     <entry>
         <title type="html"><![CDATA[STATE POLICE JAIL MAN FOLLOWING DISORDERLY CONDUCT INCIDENTS]]></title>
         <id>https://kqennewsradio.com/?p=156728</id>
@@ -772,46 +792,6 @@ The post Community Works Proposes 12 Apartments, Office at West Medford Campus a
         <summary type="html"><![CDATA[Roseburg Police reported four incidents, including a theft arrest at Walmart, two warrant arrests following a disturbance, a truck crash that damaged a utility pole on Northeast Diamond Lake Boulevard and a trespass arrest at Mercy Medical Center.]]></summary>
         <author>
             <name>The Roseburg Receiver</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Wind Advisory Issued for Douglas County With Gusts Up to 50 MPH Expected]]></title>
-        <id>6b33c9054d0a3e00019485d5</id>
-        <link href="https://www.theroseburgreceiver.com/wind-advisory-issued-for-douglas-county-with-gusts-up-to-50-mph-expected/"/>
-        <updated>2026-12-29T14:52:46.000Z</updated>
-        <summary type="html"><![CDATA[A Wind Advisory is in effect for portions of Douglas County from 9 a.m. to 3 p.m. Tuesday, with southeast winds of 20 to 30 mph and gusts up to 50 mph. Downed tree limbs and scattered power outages are possible.]]></summary>
-        <author>
-            <name>Joseph Ziegler</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Wyden Condemns Trump Administration’s Military Strike on Cuba]]></title>
-        <id>6b33c8614d0a3e00019485a9</id>
-        <link href="https://www.theroseburgreceiver.com/wyden-condemns-trump-administrations-military-strike-on-cuba/"/>
-        <updated>2026-12-29T14:51:36.000Z</updated>
-        <summary type="html"><![CDATA[Oregon U.S. Sen. Ron Wyden condemned the Trump administration’s reported military strike on Cuba Monday, criticizing the use of military force without congressional approval.]]></summary>
-        <author>
-            <name>Joseph Ziegler</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[December 29, 2026]]></title>
-        <id>6b33beda4d0a3e0001948138</id>
-        <link href="https://www.theroseburgreceiver.com/morning-scoop/december-29-2026/"/>
-        <updated>2026-12-29T14:44:00.000Z</updated>
-        <summary type="html"><![CDATA[The Roseburg Receiver Morning Scoop]]></summary>
-        <author>
-            <name>Joseph Ziegler</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[WIND ADVISORY FOR PARTS OF SOUTHERN OREGON FROM 9:00 A.M. TO 6:00 P.M. TUESDAY]]></title>
-        <id>https://kqennewsradio.com/?p=156567</id>
-        <link href="https://kqennewsradio.com/2026/12/29/wind-advisory-for-parts-of-southern-oregon-from-900-a-m-to-600-p-m-tuesday/?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=wind-advisory-for-parts-of-southern-oregon-from-900-a-m-to-600-p-m-tuesday"/>
-        <updated>2026-12-29T11:40:47.000Z</updated>
-        <summary type="html"><![CDATA[December 29, 2026 3:50 a.m.  A Wind Advisory remains in effects for parts of southern Oregon from 9:00 a.m. to 6:00 p.m. on Tuesday. Forecasters at the National Weather Service in Medford said southeast winds of 20 to 30 miles per hour with gusts up to 50 miles per hour are expected. The Advisory area...]]></summary>
-        <author>
-            <name>Kyle Bailey</name>
         </author>
     </entry>
 </feed>
